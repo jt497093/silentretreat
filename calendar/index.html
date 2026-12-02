@@ -1,21 +1,24 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
+
 <!-- Google tag (gtag.js) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-TCPSZSL94Z"></script>
 <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-TCPSZSL94Z');
-  </script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TCPSZSL94Z');
+</script>
+
 <title>Calendar | Japandi Retreats</title>
 <meta content="View upcoming Japandi Retreats dates, locations, availability and booking options." name="description"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://japandiretreats.com/calendar/" rel="canonical"/>
+
 <style>
     :root {
       --bg: #eee0cf;
@@ -258,6 +261,11 @@
       white-space: nowrap;
     }
 
+    .spots.fullyBooked {
+      color: #a34838;
+      font-weight: 600;
+    }
+
     @media (hover:hover) and (pointer:fine) {
       .retreatRow:hover {
         background: rgba(223,198,168,.14);
@@ -277,8 +285,6 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
-
-
 
     /* RESERVATION FORM */
 
@@ -538,299 +544,472 @@
         padding: 24px;
       }
     }
-
-  </style>
+</style>
 </head>
+
 <body>
+
+<!-- NAVIGATION -->
+
 <header class="topbar">
-<div class="container">
-<nav class="nav">
-<a class="brand" href="/">
+  <div class="container">
+    <nav class="nav">
+
+      <a class="brand" href="/">
         Japandi Retreats
       </a>
-<div class="navlinks"><a href="/">Home</a><a href="/intense-recovery/">Intense recovery</a><a href="/silent/">Silent retreat</a><a href="/calendar/">Calendar &amp; pricing</a><a href="/#faq">FAQ</a><a class="cta" href="#reserve">Reserve your place</a></div>
-</nav>
-</div>
+
+      <div class="navlinks">
+        <a href="/">Home</a>
+        <a href="/intense-recovery/">Intense recovery</a>
+        <a href="/silent/">Silent retreat</a>
+        <a href="/calendar/">Calendar &amp; pricing</a>
+        <a href="/#faq">FAQ</a>
+        <a class="cta" href="#reserve">Reserve your place</a>
+      </div>
+
+    </nav>
+  </div>
 </header>
+
 <main>
+
 <!-- INTRO -->
+
 <section class="pageIntro">
-<div class="container">
-<span class="eyebrow">
-        Retreat calendar
-      </span>
-<h1 class="pageTitle">
-        Upcoming retreats
-      </h1>
-<p class="pageLead">
-        Choose your retreat, check the available places and book your place directly.
-      </p>
-</div>
+  <div class="container">
+
+    <span class="eyebrow">
+      Retreat calendar
+    </span>
+
+    <h1 class="pageTitle">
+      Upcoming retreats
+    </h1>
+
+    <p class="pageLead">
+      Choose your retreat, check the available places and book your place directly.
+    </p>
+
+  </div>
 </section>
+
 <!-- UPCOMING RETREATS -->
+
 <section class="section">
-<div class="container">
-<div class="sectionIntro">
-<span class="sectionLabel">
-          Upcoming retreats
-        </span>
-<h2>
-          Retreat dates
-        </h2>
-<p>
-          Small groups, carefully chosen locations and enough time to properly
-          step away from everyday routines.
-        </p>
-</div>
-<div class="card datesCard">
-<!-- RETREAT 1 -->
-<a class="retreatRow" href="/intense-recovery/">
-<div class="date">
-            11–14 December 2026
-          </div>
-<div class="retreatName">
-            Intensive Recovery Retreat
-          </div>
-<div class="retreatMeta">
-            Japandi Lounge
-          </div>
-<div class="retreatMeta">
-            3 nights / 4 days
-          </div>
-<div class="retreatPrice">
-            €799
-          </div>
-<div class="spots">
-            8 of 10 spots available
-          </div>
-</a>
-<!-- RETREAT 2 -->
-<a class="retreatRow" href="/intense-recovery/">
-<div class="date">
-            12–15 February 2027
-          </div>
-<div class="retreatName">
-            Intensive Recovery Retreat
-          </div>
-<div class="retreatMeta">
-            Japandi Lounge
-          </div>
-<div class="retreatMeta">
-            3 nights / 4 days
-          </div>
-<div class="retreatPrice">
-            €975
-          </div>
-<div class="spots">
-            10 of 10 spots available
-          </div>
-</a>
-<!-- RETREAT 3 -->
-<a class="retreatRow" href="/intense-recovery/">
-<div class="date">
-            19–22 March 2027
-          </div>
-<div class="retreatName">
-            Intensive Recovery Retreat
-          </div>
-<div class="retreatMeta">
-            Japandi Lounge
-          </div>
-<div class="retreatMeta">
-            3 nights / 4 days
-          </div>
-<div class="retreatPrice">
-            €975
-          </div>
-<div class="spots">
-            10 of 10 spots available
-          </div>
-</a>
-<!-- RETREAT 4 -->
-<a class="retreatRow" href="/silent">
-<div class="date">
-            6–10 June 2027
-          </div>
-<div class="retreatName">
-            5 Day Silent Retreat
-          </div>
-<div class="retreatMeta">
-            Kielder, Northumberland
-          </div>
-<div class="retreatMeta">
-            4 nights / 5 days
-          </div>
-<div class="retreatPrice">
-            €2,345
-          </div>
-<div class="spots">
-            10 of 10 spots available
-          </div>
-</a>
-</div>
-<p class="calendarNote">Click a retreat above to see more specific information about the programme, schedule and hosts.</p>
-</div>
-</section><section class="section" id="reserve">
-<div class="container">
-<div class="reservationIntro">
-<span class="sectionLabel">Reservation</span>
-<h2>Reserve your place</h2>
-<p>
+  <div class="container">
+
+    <div class="sectionIntro">
+
+      <span class="sectionLabel">
+        Upcoming retreats
+      </span>
+
+      <h2>
+        Retreat dates
+      </h2>
+
+      <p>
+        Small groups, carefully chosen locations and enough time to properly
+        step away from everyday routines.
+      </p>
+
+    </div>
+
+    <div class="card datesCard">
+
+      <!-- RETREAT 1 -->
+
+      <a class="retreatRow" href="/intense-recovery/">
+
+        <div class="date">
+          11–14 December 2026
+        </div>
+
+        <div class="retreatName">
+          Intensive Recovery Retreat
+        </div>
+
+        <div class="retreatMeta">
+          Japandi Lounge
+        </div>
+
+        <div class="retreatMeta">
+          3 nights / 4 days
+        </div>
+
+        <div class="retreatPrice">
+          €799
+        </div>
+
+        <div class="spots fullyBooked">
+          Fully booked
+        </div>
+
+      </a>
+
+      <!-- RETREAT 2 -->
+
+      <a class="retreatRow" href="/intense-recovery/">
+
+        <div class="date">
+          12–15 February 2027
+        </div>
+
+        <div class="retreatName">
+          Intensive Recovery Retreat
+        </div>
+
+        <div class="retreatMeta">
+          Japandi Lounge
+        </div>
+
+        <div class="retreatMeta">
+          3 nights / 4 days
+        </div>
+
+        <div class="retreatPrice">
+          €975
+        </div>
+
+        <div class="spots fullyBooked">
+          Fully booked
+        </div>
+
+      </a>
+
+      <!-- RETREAT 3 -->
+
+      <a class="retreatRow" href="/intense-recovery/">
+
+        <div class="date">
+          2–5 July 2027
+        </div>
+
+        <div class="retreatName">
+          Intensive Recovery Retreat
+        </div>
+
+        <div class="retreatMeta">
+          Japandi Lounge
+        </div>
+
+        <div class="retreatMeta">
+          3 nights / 4 days
+        </div>
+
+        <div class="retreatPrice">
+          €975
+        </div>
+
+        <div class="spots">
+          8 of 10 spots available
+        </div>
+
+      </a>
+
+      <!-- RETREAT 4 -->
+
+      <a class="retreatRow" href="/silent">
+
+        <div class="date">
+          TBC
+        </div>
+
+        <div class="retreatName">
+          5 Day Silent Retreat
+        </div>
+
+        <div class="retreatMeta">
+          Kielder, Northumberland
+        </div>
+
+        <div class="retreatMeta">
+          4 nights / 5 days
+        </div>
+
+        <div class="retreatPrice">
+          €2,345
+        </div>
+
+        <div class="spots">
+          10 of 10 spots available
+        </div>
+
+      </a>
+
+    </div>
+
+    <p class="calendarNote">
+      Click a retreat above to see more specific information about the programme,
+      schedule and hosts.
+    </p>
+
+  </div>
+</section>
+
+<!-- RESERVATION FORM -->
+
+<section class="section" id="reserve">
+  <div class="container">
+
+    <div class="reservationIntro">
+
+      <span class="sectionLabel">
+        Reservation
+      </span>
+
+      <h2>Reserve your place</h2>
+
+      <p>
         Select the retreat you would like to join and leave your details below.
         We will contact you to confirm availability and the next steps.
       </p>
-</div>
-<div class="card reservationCard">
-<div class="successMessage" id="successMessage" role="status">
+
+    </div>
+
+    <div class="card reservationCard">
+
+      <div class="successMessage" id="successMessage" role="status">
         Thank you. Your reservation request has been sent successfully.
         We will be in touch soon.
       </div>
-<form action="https://formsubmit.co/info@japandilounge.com" method="POST">
-<input name="_subject" type="hidden" value="New Japandi Retreats reservation request"/>
-<input name="_template" type="hidden" value="table"/>
-<input name="_next" type="hidden" value="https://japandiretreats.com/calendar/?sent=1#reserve"/>
-<input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/>
-<div class="formGrid">
-<div class="field full">
-<label for="name">Full name <span class="required">*</span></label>
-<input autocomplete="name" id="name" name="Full name" required="" type="text"/>
-</div>
-<div class="field full">
-<label for="address">Address <span class="required">*</span></label>
-<input autocomplete="street-address" id="address" name="Address" placeholder="Street and house number" required="" type="text"/>
-</div>
-<div class="field">
-<label for="postcode">Postcode <span class="required">*</span></label>
-<input autocomplete="postal-code" id="postcode" name="Postcode" required="" type="text"/>
-</div>
-<div class="field">
-<label for="city">City <span class="required">*</span></label>
-<input autocomplete="address-level2" id="city" name="City" required="" type="text"/>
-</div>
-<div class="field">
-<label for="country">Country <span class="required">*</span></label>
-<input autocomplete="country-name" id="country" name="Country" required="" type="text"/>
-</div>
-<div class="field">
-<label for="phone">Telephone <span class="required">*</span></label>
-<input autocomplete="tel" id="phone" name="Telephone" required="" type="tel"/>
-</div>
-<div class="field full">
-<label for="email">Email <span class="required">*</span></label>
-<input autocomplete="email" id="email" name="Email" required="" type="email"/>
-</div>
-<div class="field full">
-<label for="retreatDate">Retreat <span class="required">*</span></label>
-<select id="retreatDate" name="Retreat" required="">
-<option value="">Select a retreat</option>
-</select>
-</div>
-<div class="field">
-<label for="participants">Number of participants <span class="required">*</span></label>
-<select id="participants" name="Number of participants" required="">
-<option value="1">1</option>
-<option value="2">2</option>
-<option value="3">3</option>
-<option value="4">4</option>
-</select>
-</div>
-<div class="field full">
-<label for="message">Anything else you would like us to know?</label>
-<textarea id="message" name="Message" placeholder="Questions, room preferences or anything else you would like to tell us."></textarea>
-</div>
-<div class="field full">
-<div class="consent">
-<input id="consent" name="Consent" required="" type="checkbox" value="Yes"/>
-<label for="consent">
+
+      <form action="https://formsubmit.co/info@japandilounge.com" method="POST">
+
+        <input name="_subject" type="hidden" value="New Japandi Retreats reservation request"/>
+        <input name="_template" type="hidden" value="table"/>
+        <input name="_next" type="hidden" value="https://japandiretreats.com/calendar/?sent=1#reserve"/>
+        <input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/>
+
+        <div class="formGrid">
+
+          <div class="field full">
+            <label for="name">
+              Full name <span class="required">*</span>
+            </label>
+            <input autocomplete="name" id="name" name="Full name" required="" type="text"/>
+          </div>
+
+          <div class="field full">
+            <label for="address">
+              Address <span class="required">*</span>
+            </label>
+            <input autocomplete="street-address" id="address" name="Address" placeholder="Street and house number" required="" type="text"/>
+          </div>
+
+          <div class="field">
+            <label for="postcode">
+              Postcode <span class="required">*</span>
+            </label>
+            <input autocomplete="postal-code" id="postcode" name="Postcode" required="" type="text"/>
+          </div>
+
+          <div class="field">
+            <label for="city">
+              City <span class="required">*</span>
+            </label>
+            <input autocomplete="address-level2" id="city" name="City" required="" type="text"/>
+          </div>
+
+          <div class="field">
+            <label for="country">
+              Country <span class="required">*</span>
+            </label>
+            <input autocomplete="country-name" id="country" name="Country" required="" type="text"/>
+          </div>
+
+          <div class="field">
+            <label for="phone">
+              Telephone <span class="required">*</span>
+            </label>
+            <input autocomplete="tel" id="phone" name="Telephone" required="" type="tel"/>
+          </div>
+
+          <div class="field full">
+            <label for="email">
+              Email <span class="required">*</span>
+            </label>
+            <input autocomplete="email" id="email" name="Email" required="" type="email"/>
+          </div>
+
+          <div class="field full">
+            <label for="retreatDate">
+              Retreat <span class="required">*</span>
+            </label>
+
+            <select id="retreatDate" name="Retreat" required="">
+              <option value="">Select a retreat</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="participants">
+              Number of participants <span class="required">*</span>
+            </label>
+
+            <select id="participants" name="Number of participants" required="">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="message">
+              Anything else you would like us to know?
+            </label>
+
+            <textarea id="message" name="Message" placeholder="Questions, room preferences or anything else you would like to tell us."></textarea>
+          </div>
+
+          <div class="field full">
+            <div class="consent">
+
+              <input id="consent" name="Consent" required="" type="checkbox" value="Yes"/>
+
+              <label for="consent">
                 I agree that Japandi Retreats may use the information provided here
                 to contact me about my retreat reservation.
                 <span class="required">*</span>
-</label>
-</div>
-</div>
-<div class="field full">
-<button class="submitBtn" type="submit">Send reservation request</button>
-<p class="formNote">
+              </label>
+
+            </div>
+          </div>
+
+          <div class="field full">
+
+            <button class="submitBtn" type="submit">
+              Send reservation request
+            </button>
+
+            <p class="formNote">
               Your request is not final until we have confirmed your place.
             </p>
-</div>
-</div>
-</form>
-</div>
-</div>
+
+          </div>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
 </section>
+
 <!-- FINAL CTA -->
+
 <section class="section">
-<div class="container">
-<div class="card finalCta">
-<span class="sectionLabel">Japandi Retreats</span>
-<h2>Slow down. Reset. Reconnect.</h2>
-<p class="finalCtaSmall">
-  Questions about a retreat, availability or whether a particular programme is
-  right for you? Contact us directly.
-</p>
-<div class="finalLinks">
-<a class="btn" href="/#faq">
-    View FAQ
-  </a>
-<a class="btn primary" href="https://wa.me/31615230319" rel="noopener" target="_blank">
-    WhatsApp us
-  </a>
-<a class="btn" href="#reserve">
-    Reserve your place
-  </a>
-</div>
-</div>
-</div>
+  <div class="container">
+
+    <div class="card finalCta">
+
+      <span class="sectionLabel">
+        Japandi Retreats
+      </span>
+
+      <h2>Slow down. Reset. Reconnect.</h2>
+
+      <p class="finalCtaSmall">
+        Questions about a retreat, availability or whether a particular programme is
+        right for you? Contact us directly.
+      </p>
+
+      <div class="finalLinks">
+
+        <a class="btn" href="/#faq">
+          View FAQ
+        </a>
+
+        <a class="btn primary" href="https://wa.me/31615230319" rel="noopener" target="_blank">
+          WhatsApp us
+        </a>
+
+        <a class="btn" href="#reserve">
+          Reserve your place
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
 </section>
+
 </main>
+
+<!-- FOOTER -->
+
 <footer class="footer">
-<div class="container">
-<div class="footerInner">
-<div>
+  <div class="container">
+
+    <div class="footerInner">
+
+      <div>
         © <span id="y"></span> Japandi Retreats
       </div>
-<div>
+
+      <div>
         Small-group retreats in inspiring natural locations
       </div>
-<div>
+
+      <div>
         WhatsApp:
         <a href="https://wa.me/31615230319">
           +31 6 15230319
         </a>
-</div>
-<div>
+      </div>
+
+      <div>
         Instagram:
         <a href="https://www.instagram.com/japandiretreats?stkn=MXI2a21rb2N6cTJsaA%3D%3D&utm_source=qr" rel="noopener" target="_blank">
           @japandiretreats
         </a>
-</div>
-</div>
-</div>
+      </div>
+
+    </div>
+
+  </div>
 </footer>
+
 <script>
+
+  // Automatically update the copyright year.
   document.getElementById("y").textContent = new Date().getFullYear();
 
-  // Keep the reservation dropdown in sync with the retreat rows above.
+  // Keep the reservation dropdown in sync with the retreat rows.
   const retreatSelect = document.getElementById("retreatDate");
 
   document.querySelectorAll(".retreatRow").forEach((row) => {
+
     const date = row.querySelector(".date")?.textContent.trim();
     const name = row.querySelector(".retreatName")?.textContent.trim();
+    const spots = row.querySelector(".spots")?.textContent.trim();
 
-    if (!date || !name) return;
+    // Exclude fully booked retreats from the reservation form.
+    if (!date || !name || spots?.toLowerCase() === "fully booked") {
+      return;
+    }
 
     const option = document.createElement("option");
+
     option.value = `${date} | ${name}`;
     option.textContent = `${date} | ${name}`;
+
     retreatSelect.appendChild(option);
+
   });
 
+  // Show confirmation after a successful reservation request.
   const params = new URLSearchParams(window.location.search);
 
   if (params.get("sent") === "1") {
     document.getElementById("successMessage")?.classList.add("show");
   }
+
 </script>
+
 </body>
 </html>
